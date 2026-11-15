@@ -1,0 +1,22 @@
+schema: 1
+id: org.fleet.metrics
+name: Metrics
+description: OpenMetrics endpoint for torrents, clients, disk, and jobs.
+version: 1.0.0
+api: ">=1.0.0 <2.0.0"
+engines:
+  - rtorrent
+capabilities:
+  - storage.read
+  - storage.write
+  - torrents.read
+  - gateways.read
+  - jobs.read
+  - system.read
+frontend:
+  type: declarative
+  entry: ui/extension.json
+backend:
+  type: process
+  executable: bin/metrics-worker
+  protocol: jsonrpc-2

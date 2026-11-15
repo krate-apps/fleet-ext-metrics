@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "extensionId": "org.fleet.metrics",
+  "pages": [
+    {
+      "id": "metrics",
+      "title": "Metrics",
+      "route": "/ext/org.fleet.metrics/metrics"
+    }
+  ],
+  "actions": [
+    {
+      "id": "preview",
+      "label": "Preview /metrics text",
+      "target": "global",
+      "primary": true
+    },
+    {
+      "id": "scrape-url",
+      "label": "Show scrape URL",
+      "target": "global"
+    }
+  ],
+  "panels": [
+    {
+      "id": "metrics",
+      "title": "Metrics",
+      "placement": "settings"
+    }
+  ],
+  "forms": [
+    {
+      "id": "metrics-settings",
+      "title": "Metrics — loopback OpenMetrics scrape",
+      "loadMethod": "ext.metrics.getSettings",
+      "submitMethod": "ext.metrics.saveSettings",
+      "fields": [
+        {
+          "name": "enabled",
+          "label": "Enabled (bind loopback scrape server)",
+          "kind": "boolean",
+          "help": "Master switch for this worker."
+        },
+        {
+          "name": "listenAddr",
+          "label": "Listen address (loopback only, e.g. 127.0.0.1:19105)",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "bearerToken",
+          "label": "Optional bearer token (Authorization: Bearer …)",
+          "kind": "text"
+        },
+        {
+          "name": "intervalSec",
+          "label": "Refresh interval (seconds)",
+          "kind": "number",
+          "required": true,
+          "help": "How often the worker wakes up.",
+          "placeholder": "60",
+          "advanced": true
+        },
+        {
+          "name": "scrapeURL",
+          "label": "Scrape URL",
+          "kind": "text",
+          "help": "Read-only hint; also shown in the status strip above."
+        },
+        {
+          "name": "listening",
+          "label": "Server listening",
+          "kind": "boolean",
+          "help": "Read-only hint from the worker."
+        },
+        {
+          "name": "lastSuccessAt",
+          "label": "Last successful scrape (UTC)",
+          "kind": "text",
+          "help": "Empty until the first successful OpenMetrics render."
+        },
+        {
+          "name": "lastError",
+          "label": "Last error",
+          "kind": "text"
+        }
+      ],
+      "description": "Expose Prometheus-style metrics for your Fleet host."
+    }
+  ]
+}
