@@ -12,16 +12,49 @@
 </p>
 
 <p align="center">
+  <a href="#configuration">Configuration</a> ·
   <a href="#install">Install</a> ·
   <a href="https://github.com/krate-apps/fleet">Fleet</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket">Official bucket</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket/blob/main/extensions.md">All extensions</a> ·
   <a href="https://github.com/krate-apps/fleet/blob/main/docs/developer/create-extension.md">Create an extension</a>
+
 </p>
 
 ---
 
 <p align="center"><code>org.fleet.metrics</code> · official Fleet extension · SDK worker package</p>
+
+
+<!-- fleet-config:start -->
+## Configuration
+
+Turn this extension **on/off** with **Extensions → Activate / Deactivate**. There is no separate Enabled checkbox in settings; Apply only saves options. After a Fleet host upgrade, use **Reload workers** if RPC returns `extension worker not active`.
+
+### Parameters
+
+#### Metrics — loopback OpenMetrics scrape
+
+Expose Prometheus-style metrics for your Fleet host.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Listen address (loopback only, e.g. 127.0.0.1:19105) (`listenAddr`) | text | yes | — |
+| Optional bearer token (Authorization: Bearer …) (`bearerToken`) | text | no | — |
+| Refresh interval (seconds) (`intervalSec`) | number | yes | How often the worker wakes up. Placeholder: `60` Advanced (under More options). |
+| Scrape URL (`scrapeURL`) | text | no | Read-only hint; also shown in the status strip above. |
+| Server listening (`listening`) | boolean | no | Read-only hint from the worker. |
+| Last successful scrape (UTC) (`lastSuccessAt`) | text | no | Empty until the first successful OpenMetrics render. |
+| Last error (`lastError`) | text | no | — |
+
+### Actions
+
+| Action | Notes |
+| --- | --- |
+| Preview /metrics text | Primary; Target: `global` |
+| Show scrape URL | Target: `global` |
+
+<!-- fleet-config:end -->
 
 ## Install
 
