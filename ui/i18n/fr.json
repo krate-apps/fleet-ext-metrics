@@ -1,0 +1,22 @@
+{
+  "actions.preview.label": "Aperçu du texte /metrics",
+  "actions.scrape-url.label": "Afficher l’URL de scrape",
+  "forms.metrics-settings.description": "Expose des métriques style Prometheus pour votre hôte Fleet.",
+  "forms.metrics-settings.fields.bearerToken.label": "Optionnel bearer token (Authorization: Bearer …)",
+  "forms.metrics-settings.fields.enabled.help": "Interrupteur principal de ce worker.",
+  "forms.metrics-settings.fields.enabled.label": "Activé (bind loopback scrape server)",
+  "forms.metrics-settings.fields.intervalSec.help": "Fréquence de réveil du worker.",
+  "forms.metrics-settings.fields.intervalSec.label": "Actualiser interval (seconds)",
+  "forms.metrics-settings.fields.intervalSec.placeholder": "60",
+  "forms.metrics-settings.fields.lastError.label": "Last erreur",
+  "forms.metrics-settings.fields.lastSuccessAt.help": "Empty until the first successful OpenMétriques render.",
+  "forms.metrics-settings.fields.lastSuccessAt.label": "Dernier scrape réussi (UTC)",
+  "forms.metrics-settings.fields.listenAddr.label": "Adresse d’écoute (loopback seul, ex. 127.0.0.1:19105)",
+  "forms.metrics-settings.fields.listening.help": "Indice en lecture seule fourni par le worker.",
+  "forms.metrics-settings.fields.listening.label": "Serveur listening",
+  "forms.metrics-settings.fields.scrapeURL.help": "Indice en lecture seule ; aussi affiché dans la barre d’état ci-dessus.",
+  "forms.metrics-settings.fields.scrapeURL.label": "URL de scrape",
+  "forms.metrics-settings.title": "Métriques — loopback OpenMétriques scrape",
+  "pages.metrics.title": "Métriques",
+  "panels.metrics.title": "Métriques"
+}

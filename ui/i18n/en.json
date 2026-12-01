@@ -1,0 +1,22 @@
+{
+  "actions.preview.label": "Preview /metrics text",
+  "actions.scrape-url.label": "Show scrape URL",
+  "forms.metrics-settings.description": "Expose Prometheus-style metrics for your Fleet host.",
+  "forms.metrics-settings.fields.bearerToken.label": "Optional bearer token (Authorization: Bearer …)",
+  "forms.metrics-settings.fields.enabled.help": "Master switch for this worker.",
+  "forms.metrics-settings.fields.enabled.label": "Enabled (bind loopback scrape server)",
+  "forms.metrics-settings.fields.intervalSec.help": "How often the worker wakes up.",
+  "forms.metrics-settings.fields.intervalSec.label": "Refresh interval (seconds)",
+  "forms.metrics-settings.fields.intervalSec.placeholder": "60",
+  "forms.metrics-settings.fields.lastError.label": "Last error",
+  "forms.metrics-settings.fields.lastSuccessAt.help": "Empty until the first successful OpenMetrics render.",
+  "forms.metrics-settings.fields.lastSuccessAt.label": "Last successful scrape (UTC)",
+  "forms.metrics-settings.fields.listenAddr.label": "Listen address (loopback only, e.g. 127.0.0.1:19105)",
+  "forms.metrics-settings.fields.listening.help": "Read-only hint from the worker.",
+  "forms.metrics-settings.fields.listening.label": "Server listening",
+  "forms.metrics-settings.fields.scrapeURL.help": "Read-only hint; also shown in the status strip above.",
+  "forms.metrics-settings.fields.scrapeURL.label": "Scrape URL",
+  "forms.metrics-settings.title": "Metrics — loopback OpenMetrics scrape",
+  "pages.metrics.title": "Metrics",
+  "panels.metrics.title": "Metrics"
+}

@@ -1,91 +1,91 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.metrics",
   "pages": [
     {
       "id": "metrics",
-      "title": "Metrics",
+      "title": "pages.metrics.title",
       "route": "/ext/org.fleet.metrics/metrics"
     }
   ],
   "actions": [
     {
       "id": "preview",
-      "label": "Preview /metrics text",
+      "label": "actions.preview.label",
       "target": "global",
       "primary": true
     },
     {
       "id": "scrape-url",
-      "label": "Show scrape URL",
+      "label": "actions.scrape-url.label",
       "target": "global"
     }
   ],
   "panels": [
     {
       "id": "metrics",
-      "title": "Metrics",
+      "title": "panels.metrics.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "metrics-settings",
-      "title": "Metrics — loopback OpenMetrics scrape",
+      "title": "forms.metrics-settings.title",
       "loadMethod": "ext.metrics.getSettings",
       "submitMethod": "ext.metrics.saveSettings",
       "fields": [
         {
           "name": "enabled",
-          "label": "Enabled (bind loopback scrape server)",
+          "label": "forms.metrics-settings.fields.enabled.label",
           "kind": "boolean",
-          "help": "Master switch for this worker."
+          "help": "forms.metrics-settings.fields.enabled.help"
         },
         {
           "name": "listenAddr",
-          "label": "Listen address (loopback only, e.g. 127.0.0.1:19105)",
+          "label": "forms.metrics-settings.fields.listenAddr.label",
           "kind": "text",
           "required": true
         },
         {
           "name": "bearerToken",
-          "label": "Optional bearer token (Authorization: Bearer …)",
+          "label": "forms.metrics-settings.fields.bearerToken.label",
           "kind": "text"
         },
         {
           "name": "intervalSec",
-          "label": "Refresh interval (seconds)",
+          "label": "forms.metrics-settings.fields.intervalSec.label",
           "kind": "number",
           "required": true,
-          "help": "How often the worker wakes up.",
-          "placeholder": "60",
+          "help": "forms.metrics-settings.fields.intervalSec.help",
+          "placeholder": "forms.metrics-settings.fields.intervalSec.placeholder",
           "advanced": true
         },
         {
           "name": "scrapeURL",
-          "label": "Scrape URL",
+          "label": "forms.metrics-settings.fields.scrapeURL.label",
           "kind": "text",
-          "help": "Read-only hint; also shown in the status strip above."
+          "help": "forms.metrics-settings.fields.scrapeURL.help"
         },
         {
           "name": "listening",
-          "label": "Server listening",
+          "label": "forms.metrics-settings.fields.listening.label",
           "kind": "boolean",
-          "help": "Read-only hint from the worker."
+          "help": "forms.metrics-settings.fields.listening.help"
         },
         {
           "name": "lastSuccessAt",
-          "label": "Last successful scrape (UTC)",
+          "label": "forms.metrics-settings.fields.lastSuccessAt.label",
           "kind": "text",
-          "help": "Empty until the first successful OpenMetrics render."
+          "help": "forms.metrics-settings.fields.lastSuccessAt.help"
         },
         {
           "name": "lastError",
-          "label": "Last error",
+          "label": "forms.metrics-settings.fields.lastError.label",
           "kind": "text"
         }
       ],
-      "description": "Expose Prometheus-style metrics for your Fleet host."
+      "description": "forms.metrics-settings.description"
     }
   ]
 }
